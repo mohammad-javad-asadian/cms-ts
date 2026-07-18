@@ -5,7 +5,70 @@
     <meta name="author" content="mohammad javad asadian" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./public/style/app.css" />
+    <link rel="stylesheet" href="./css/style.css" />
     <title>CMS</title>
   </head>
-  <body></body>
+  <body
+    class="w-screen h-screen flex items-center justify-center relative overflow-hidden"
+  >
+    <main class="p-5 m-5 flex flex-col items-center justify-center gap-2">
+      <h2 class="font-mouse text-4xl max-sm:text-3xl text-center">
+        Welcome to the user login page
+      </h2>
+      <p
+        class="font-light uppercase w-[60%] text-center mb-5 max-sm:w-[90%] text-[14px]"
+      >
+        You can access the management dashboard of any user by selecting it
+      </p>
+      <section
+        class="flex flex-row items-center justify-center gap-5 flex-wrap"
+      >
+        <a
+          class="flex flex-col items-center justify-center p-2 cursor-default transition-all hover:scale-[1.2] hover:rotate-[-2deg] hover:shadow-2xs"
+          href="http://www.google.com"
+          id="btn_card_teacher"
+        >
+          <img
+            src="./asset/svg/school.svg"
+            alt="icon-user-teacher"
+            class="w-15"
+          />
+          <h5 class="text-3xl font-mouse uppercase">teacher</h5>
+          <p class="text-center font-light w-40 m-2">
+            Login to the teacher user management page
+          </p>
+        </a>
+        <a
+          class="flex flex-col items-center justify-center p-2 cursor-default transition-all hover:scale-[1.2] hover:rotate-[-2deg] hover:shadow-2xs"
+          href="http://www.google.com"
+          id="btn_card_student"
+        >
+          <img
+            src="./asset/svg/groups.svg"
+            alt="icon-user-student"
+            class="w-20"
+          />
+          <h5 class="text-2xl font-mouse uppercase">student</h5>
+          <p class="text-center font-light w-40">
+            Login to the student user management page
+          </p>
+        </a>
+        <a
+          class="flex flex-col h-full items-center justify-center p-2 cursor-default transition-all hover:scale-[1.2] hover:rotate-[-2deg] hover:shadow-2xs"
+          href="http://www.google.com"
+          id="btn_card_admin"
+        >
+          <img
+            src="./asset/svg/account_circle.svg"
+            alt="icon-user-admin"
+            class="w-20"
+          />
+          <h5 class="text-2xl font-mouse uppercase">admin</h5>
+          <p class="text-center font-light w-40">
+            Log in to the all users management page
+          </p>
+        </a>
+      </section>
+    </main>
+  </body>
 </html>
