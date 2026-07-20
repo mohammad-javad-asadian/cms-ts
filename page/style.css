@@ -1,0 +1,38 @@
+main {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url(../asset/pattern/patternpad.svg);
+  background-size: cover;
+  z-index: -10;
+  opacity: 0.02;
+  overflow: hidden;
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  color: rgb(0, 153, 255);
+  background-color: #fff;
+  padding: 1px 5px;
+  border-radius: 10px;
+  transform: translate(-15px, -20px);
+  -webkit-transform: translate(-15px, -20px);
+  -moz-transform: translate(-15px, -20px);
+  -ms-transform: translate(-15px, -20px);
+  -o-transform: translate(-15px, -20px);
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}

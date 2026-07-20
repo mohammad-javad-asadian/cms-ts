@@ -4,4 +4,5 @@
 
 @theme {
   --font-mouse: "Mouse Memoirs", cursive;
+  --breakpoint-mm: 395px;
 }
