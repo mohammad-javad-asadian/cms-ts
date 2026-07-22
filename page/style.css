@@ -1,4 +1,7 @@
-main {
+main,
+header,
+main > section,
+main > section:nth-child(2) > div {
   background: rgba(255, 255, 255, 0.2);
   border-radius: 16px;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
@@ -16,7 +19,7 @@ body::before {
   background-image: url(../asset/pattern/patternpad.svg);
   background-size: cover;
   z-index: -10;
-  opacity: 0.02;
+  opacity: 0.05;
   overflow: hidden;
 }
 
@@ -35,4 +38,14 @@ input:not(:placeholder-shown) + label {
   -moz-border-radius: 10px;
   -ms-border-radius: 10px;
   -o-border-radius: 10px;
+}
+
+header > section:nth-child(2) > div:hover {
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow: hidden;
 }
